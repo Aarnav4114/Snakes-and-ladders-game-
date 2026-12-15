@@ -1,9 +1,60 @@
-<html>
-<heAD>
-  <TITLE> tHIS IS DEMO pAGE</TITLE>
-  
-</heAD>
-  <body>
-    This is a test demo
-  </body>
+<header>
+    <h1>🐍 SNAKES & LADDERS 🪜</h1>
+    <div class="subtitle">⚡ 3D NEON ARCADE EDITION ⚡</div>
+</header>
+
+<main class="game">
+
+    <!-- GAME BOARD -->
+    <section class="board" id="board"></section>
+
+    <!-- GAME CONTROL PANEL -->
+    <aside class="panel">
+
+        <h2>🎮 GAME CONTROL</h2>
+
+        <div class="player active" id="player1">
+            🔴 PLAYER 1
+            <p id="score1">Position: 0</p>
+        </div>
+
+        <div class="player" id="player2">
+            🔵 PLAYER 2
+            <p id="score2">Position: 0</p>
+        </div>
+
+        <h3>DIGITAL DICE</h3>
+
+        <div class="dice" id="dice">🎲</div>
+
+        <button id="rollBtn" onclick="rollDice()">
+            🎲 ROLL DICE
+        </button>
+
+        <button onclick="restartGame()">
+            🔄 RESTART GAME
+        </button>
+
+        <div id="message">
+            Welcome to the 3D Game!
+            Player 1 starts.
+        </div>
+
+        <div class="legend">
+            🐍 Snake = Move Down<br>
+            🪜 Ladder = Move Up<br>
+            🏆 Reach 100 to Win!
+        </div>
+
+    </aside>
+
+</main>
+
+<footer>
+    <h3>⚡ PLAY • LEARN • WIN ⚡</h3>
+    <p>Designed by Aarnav Bhatt | Std. 7 | Div. B</p>
+</footer>
+
+<script src="game.js"></script>
+</body>
 </html>
